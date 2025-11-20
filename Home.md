@@ -1,4 +1,4 @@
-**# Wiki - Home Sweet Home**
+# Wiki - Home Sweet Home
 
 ***
 
